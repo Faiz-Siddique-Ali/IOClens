@@ -1,0 +1,1 @@
+The malware contacted hxxp://bad-update[.]example and 203.0.113[.]77. Internal host 192.168.1.5 was affected.
